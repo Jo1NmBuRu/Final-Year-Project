@@ -1,0 +1,81 @@
+/* Login Container */
+body {
+    background-color: grey;
+    height: 100vh;
+}
+
+.login-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: black;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .login-container h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: springgreen;
+  }
+  
+  .login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .login-container label {
+    font-size: 1.2em;
+    color: #333;
+    text-align: left;
+    display: block;
+    margin-bottom: 5px;
+    color: springgreen;
+  }
+  
+  .login-container input {
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .login-container button {
+    padding: 10px 20px;
+    font-size: 1.2em;
+    color: #fff;
+    background-color: springgreen;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .login-container button:hover {
+    background-color: #004b99;
+  }
+  
+  .login-container .pass{
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    padding: 5px;
+  }
+
+  .login-container p {
+    color: white;
+  }
+
+  .login-container .reg {
+    color: springgreen;
+    margin-top: -20px;
+  }
+  
+  .login-container a:hover {
+    text-decoration: underline;
+    color: springgreen;
+  }
+  

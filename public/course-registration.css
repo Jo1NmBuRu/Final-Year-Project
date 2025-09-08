@@ -1,0 +1,95 @@
+/* Registration Container */
+.registration-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: black;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    color: white;
+  }
+  
+  .registration-container h1 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: springgreen;
+    text-transform: uppercase;
+  }
+  
+  .registration-container p {
+    font-size: 1.2em;
+    line-height: 1.5;
+  }
+  
+  .section {
+    margin-bottom: 20px;
+  }
+  
+  .section h2 {
+    font-size: 1.5em;
+    color: #0066cc;
+  }
+
+  .login-section h2 {
+    color: springgreen;
+  }
+
+  .courses-section h2 {
+    color: springgreen;
+  }
+
+  .schedule-section h2 {
+    color: springgreen;
+  }
+
+  .select-courses-section h2 {
+    color: springgreen;
+  }
+
+  .submit-section h2 {
+    color: springgreen;
+  }
+
+  .payment-section h2 {
+    color: springgreen;
+  }
+
+  .print-schedule-section h2 {
+    color: springgreen;
+  }
+  
+  .section p {
+    font-size: 1.2em;
+  }
+  
+  .button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #0066cc;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+  }
+  
+  .button:hover {
+    background-color: #004b99;
+  }
+  
+  .back-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #0066cc;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+  }
+  
+  .back-button:hover {
+    background-color: #004b99;
+  }
+  

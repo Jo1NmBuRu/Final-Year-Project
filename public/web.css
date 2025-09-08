@@ -1,0 +1,411 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    background-color: black;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    background-color: springgreen;
+    position: sticky;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    border: 2px solid black;
+    border-radius: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-content {
+    height: 100vh;
+}
+
+.main-content .hero-section {
+    min-height: 400px;
+    width: 100%;
+    position: relative;
+}
+
+
+
+
+.hero-section {
+    position: relative;
+}
+
+.hero-section .grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+    position: relative;
+    width: 80%;
+    min-height: 400px;
+    margin-left: 80px;
+}
+
+.hero-section .grid-container .grid-image1 {
+    background: url("https://images.unsplash.com/photo-1576495199011-eb94736d05d6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2FtcHVzfGVufDB8fDB8fHww");
+    background-size: cover;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    margin-left: 15px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.hero-section .grid-container .grid-image2 {
+    background: url("https://media.istockphoto.com/id/1215927063/photo/studying-is-a-cruise-when-you-love-your-majors.jpg?s=1024x1024&w=is&k=20&c=fZ5ejYV78ZOWgt1rh-ep4Pbg4XsMP5KGa08E6Qth_nA=");
+    background-size: cover;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    margin-left: 15px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.hero-section .grid-container .grid-image3 {
+    background: url("https://images.unsplash.com/photo-1532649538693-f3a2ec1bf8bd?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: contain;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    margin-left: 15px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.hero-section .hidden {
+    display: none;
+    color: green;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    font-size: 25px;
+    font-family: cursive;
+    top: 0;
+    border: 2px dotted black;
+    box-shadow: 0 4px 10px springgreen;
+    overflow: hidden;
+    
+       
+}
+
+.main-content {
+    background-color: black;
+    position: relative;
+}
+
+.hero-section button {
+    
+    width: 120px;
+    height: 45px;
+    background-color: green;
+    box-shadow: 0 4px 8px ;
+    margin: 50px;
+    cursor: pointer;
+    color: white;
+    box-shadow: 0 4px 8px springgreen;
+}
+
+
+
+.hero-section .hero-btn-container {
+    display: flex;
+    justify-content: center;
+}
+
+.highlights .highlight-item {
+    background-color: black;
+    
+}
+
+.highlights .highlight-item .comp-img {
+    width: 600px;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    background-color: springgreen;
+    align-items: center;
+    margin-left: 250px;
+}
+
+.highlights .highlight-item .img-comp {
+    width: 400px;
+    height: 500px;
+}
+
+.highlights .highlight-item h3 {
+    color: white;
+    margin-left: 50px;
+    color: springgreen;
+    font-size: bold;
+    margin: 25px;
+}
+
+.highlights .highlight-item  p {
+    font-size: 18px;
+    margin: 20px;
+    padding: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.highlights .highlight-item .news-snippet p {
+    padding: 20px;
+    margin-bottom: 100px;
+}
+
+.highlights .highlight-item h2 {
+    color: green;
+    text-align: center;
+    font-size: 20px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    margin: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 500px;
+    height: 35px;
+    align-items: center;
+    margin-left: 30%;
+    box-shadow: 0 4px 8px springgreen;
+    margin-top: 60px;
+    margin-top: 100px;
+}
+
+.highlights .highlight-item p {
+    margin-left: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    margin-bottom: 50px;
+}
+
+.highlights .highlight-item .btn-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.highlights .highlight-item button {
+    width: 100px;
+    height: 40px;
+    background-color: black;
+    color: white;
+    box-shadow: 0 4px 8px springgreen;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.paragraphvisible {
+        display: block;
+        color: springgreen;
+        margin-left: auto;
+        margin-right: auto;
+        width: 50%;
+        font-size: 25px;
+        font-family: cursive;
+        top: 0;
+        border: 2px dotted black;
+        box-shadow: 0 4px 10px green;
+        overflow: hidden;
+}
+
+
+.hero-section h1 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: bold;
+    color: green;
+    text-decoration: underline;
+    margin-left: 50px;  
+}
+
+
+
+
+.container .logo {
+    position: relative;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+    text-transform: uppercase;
+    left: 2%;
+    color: white;
+    border: 2px solid black;
+    box-shadow: 0 4px 12px green;
+    border-radius: 5px;
+    background-color: black;
+    margin: 10px;
+    padding: 5px;
+}
+
+.container .test-btn {
+    width: 120px;
+    height: 35px;
+    background-color: rgb(31, 165, 31);
+    color: black;
+    font-size: 18px;
+}
+
+.sidebar {
+    display: block;
+    background-color: black;
+    position: fixed;
+    top: 70px;
+    right: 0;
+    width: 250px; 
+    border: 1px dashed green;
+    border-radius: 15px;
+    overflow: auto;
+}
+
+.container .sidebar a {
+    display: block;
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    margin: 10px;
+    border: 1px solid green;
+    border-radius: 5px;
+}
+
+.container .sidebar a:hover {
+    background-color: springgreen;
+    color: black;
+    border: 1px dashed black;
+    border-radius: 5px;
+}
+
+.container .icon-btn {
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.collapsed {
+    margin-left: 0;
+    width: 0;
+}  
+
+
+.footer {
+    background-color: black;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 10px;
+  }
+  
+  .footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+  }
+  
+  .footer-section h4 {
+    border-bottom: 2px solid white;
+    color: springgreen;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-size: bold;
+  }
+  
+  .footer-section p,
+  .footer-section ul {
+    margin: 5px 0;
+  }
+
+  .footer-section p{
+    color: white;
+    margin: 5px;
+    padding: 0 5px;
+  }
+  
+  .footer-section ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .footer-section ul li {
+    margin: 5px;
+  }
+  
+  .footer-section a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .footer-section a:hover {
+    text-decoration: underline;
+    color: springgreen;
+  }
+  
+  .footer-bottom {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #fff;
+  }
+
+  .footer-bottom p {
+    color: white;
+  }
+
+  /* Social Media Icons */
+.footer-section .social-fb {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.5em;
+    transition: color 0.3s;
+  }
+
+  .footer-section .social-fb:hover {
+    color: springgreen;
+  }
+
+  .footer-section .social-x {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.5em;
+    transition: color 0.3s;
+  }
+
+  .footer-section .social-x:hover {
+    color: springgreen;
+  }
+
+  .footer-section .social-ig {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.5em;
+    transition: color 0.3s;
+  }
+
+  .footer-section .social-ig:hover {
+    color: springgreen;
+  }
+
+
+  
+  .social-icon:hover {
+    color: #00aced;
+  }
+  
